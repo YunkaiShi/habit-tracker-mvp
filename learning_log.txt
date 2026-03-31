@@ -1,0 +1,9 @@
+=== Session Start: 2026-03-31 ===
+User: full-stack beginner; wants roadmap + resources; start log.
+
+User chose Python full stack; asked which options are recommended among routes.\n
+User switched to JavaScript full stack.\n
+User can study 10 hours/week; chose Habit Tracker MVP (React + Express + PostgreSQL).\n
+Defined AI daily feedback spec; created habit-mvp structure (client/server/docs).\n
+Built React frontend prototype with dark GitHub-style heatmap UI in habit-mvp/client (App.jsx, App.css, index.css).\n
+2026-04-01: Ran frontend prototype successfully. Learned App.jsx basics (import, const, component function, className, JSX {}, map list rendering, ternary). Notes saved to habit_mvp_notes_appjsx_basics.txt.\n

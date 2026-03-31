@@ -1,0 +1,40 @@
+﻿React App.jsx 基础语法笔记（面向小白）
+日期：2026-04-01
+
+1) import 引入
+- import './App.css'
+含义：把 App.css 的样式加载进来。
+
+2) const 常量
+- const habits = [ ... ]
+含义：定义一个不会被重新赋值的变量。这里是一个数组，里面装对象。
+对象里有属性：name、streak、done。
+
+3) 组件是函数
+- function App() { return ( ... ) }
+含义：React 组件就是函数，return 里的结构就是页面。
+
+4) className 绑定样式
+- <div className="app">
+含义：在 React 里用 className 来写 CSS 类名。
+
+5) {} 在 JSX 中写 JavaScript
+- <p>{habit.name}</p>
+含义：大括号内是 JS 表达式，会显示具体的值。
+
+6) map 渲染列表
+- {habits.map((habit) => ( <li>...</li> ))}
+含义：遍历数组，每一项生成一个列表元素。
+
+7) 三元运算符做条件
+- className={habit.done ? 'done' : ''}
+含义：如果 done 为 true 就加上 done 类名，否则不加。
+
+8) export default
+- export default App
+含义：导出组件，其他文件才能 import 使用。
+
+小练习建议
+- 修改 habits 里的名字，看看界面变化
+- 把 done 改成 true/false 观察高亮
+- 增加一条习惯，观察列表是否变长
